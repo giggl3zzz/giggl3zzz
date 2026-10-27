@@ -1,4 +1,4 @@
-# Best viwed on desktop, apologies
+# Best viewed on desktop, apologies
 <p align="center"><img src="purple down border.png" alt="dr ratio eidolon 2, 4, and 6"width="600"></p>
 <p align="center"><img width="1024" height="575" alt="Untitled670_20261002143005" src="https://github.com/user-attachments/assets/fddeec45-13eb-4edc-88e1-f13a8b3931c8" />
 
