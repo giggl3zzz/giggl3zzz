@@ -35,6 +35,6 @@
  <img width="25%" alt="Untitled713_20261128133101" src="https://github.com/user-attachments/assets/38b26587-c8ff-4504-8344-670d5a7856d9" />
 </p></br>
 
-&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;[ata](https://giggl3zzz.atabook.org/)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;[sp](https://giggl3zzzfo.straw.page)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;
+&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;[ata](https://giggl3zzz.atabook.org/)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;[sp](https://giggl3zzzfo.straw.page)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;
 &emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;[prns.cc](https://pronouns.cc/@giggl3zz)</br></br>
 <img width="100%" height="82" alt="Untitled713_20261128142921" src="https://github.com/user-attachments/assets/4a1fb2ea-8015-400c-b82e-8bd4404d84b5" />
