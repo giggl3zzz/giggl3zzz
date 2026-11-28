@@ -1,23 +1,39 @@
 # Best viewed on desktop, apologies
-<p align="center"><img src="purple down border.png" alt="dr ratio eidolon 2, 4, and 6"width="600"></p>
-<p align="center"><img width="1024" height="575" alt="Untitled670_20261002143005" src="https://github.com/user-attachments/assets/fddeec45-13eb-4edc-88e1-f13a8b3931c8" />
+<img width="736" height="82" alt="Untitled713_202611281429211" src="https://github.com/user-attachments/assets/2e7a1fba-ce85-4f1c-ae19-0381a65363da" />
 
-<p align="center"><img src="purple up border.png" alt="dr ratio eidolon 2, 4, and 6"width="600"></p>
-<p align="center"><img width="20" height="20" alt="purple bow" src="https://github.com/user-attachments/assets/b36cef63-bb8d-48d8-a9d4-c3891be22a52" /> ⌞gabe ◞ 15⌝<img width="19" height="19" alt="purple pill" src="https://github.com/user-attachments/assets/77fe0d25-933c-4713-8ddb-3844d0bfc97f" /></p>
-<p align="center"><img src="rainbow.png"><img src="gay.png"><img src="trans.png"><img src="transmasc.png"><img src="ace.png"></p>
-<p align="center">⌞c*h*k freely ! sign ata or sp if u want to be oomfies. make sure to leave down ur github <br /> <img width="20" height="20" alt="purple swirl" src="https://github.com/user-attachments/assets/6868f95b-14b4-4a1a-95b7-faad8d7639d4" />
- any1 can cuddle me at anytime !! i love cuddles dont be afraid to cuddle me randomly <img width="17" height="17" alt="purple beaker" src="https://github.com/user-attachments/assets/200c8d47-1f32-4934-b727-8b538c2c6ba0" />
- <br /> you may need to whisper me most of the time, i dont pay attention to pub chats that arent from friends⌝</p>
-<p align="center"><img width="257" height="28" alt="Captură de ecran 2026-08-21 134034" src="https://github.com/user-attachments/assets/496daeb4-ba12-448a-a11f-c8aac9496f76" /></p>
-<p align="center"><img width="100" height="18" alt="fo love" src="https://github.com/user-attachments/assets/eb4e11f3-c911-45c6-b6c9-1998a32725fe" /><img width="52" height="18" alt="single" src="https://github.com/user-attachments/assets/2cbc1e9b-095e-492e-9dbf-3ae99dba2e8a" /><img width="150" height="20" alt="kqangel" src="https://github.com/user-attachments/assets/e611e491-fd8a-46bf-b2f0-00af6674a45b" /><img width="67" height="18" alt="honkai" src="https://github.com/user-attachments/assets/c7707ade-aa2a-4978-a0fd-07803d943eca" /><img width="61" height="18" alt="he him" src="https://github.com/user-attachments/assets/9e070041-e855-4f56-85c6-aa3467866cb3" /></p>
+<table>
+    <tr>
+    <th align="center">
+     <img width="310" height="45" alt="Untitled712_20261128131727" src="https://github.com/user-attachments/assets/494d3da8-0601-404e-8452-c49c57c57112" /> </br>
+ <p align="center"> <img src="piratebutton.gif"></br>
+    ‿̩͙‿੭  <img src="whitebow.gif"> ⠀ৎ‿̩͙‿</br>
+❝ gabe , 5teen ❞</br>
+۶ৎ c+h+k freely ♤</br>
+ིྀ s.ata 2b oomfs ◇</br>
+୨•୧ 𓎟𓎟 <img src="bloodyheart.gif"> 𓎟𓎟 ୨•୧ </br>  
+<p align="center">
+<img src="gay.png">
+<img src="transmasc.png">
+<img src="rainbow.png">
+</p>
+ ❝ 𝑻𝒂𝒃𝒔 𝒐𝒏 𝒎𝒆! 𝑫𝒐𝒏'𝒕 𝒂𝒔𝒌, 𝒋𝒖𝒔𝒕 𝒔𝒑𝒆𝒏𝒅. ❞
+ </br></br>
+<img width="310" height="45" alt="Untitled712_20261128131727" src="https://github.com/user-attachments/assets/4dcc6cbf-bd41-4dc5-9219-a982498f8dd8" />
+    </th>
+    <td align="center">
+      <img <img width="294" height="380" alt="Untitled711_20261128130530" src="https://github.com/user-attachments/assets/7383f09f-1bf3-4d42-a670-9b7f54adbe85"/> <br>
+     <img src="mylovebutton.gif">
+      ❝ 𝑯𝒊𝒈𝒉 𝒔𝒕𝒂𝒌𝒆𝒔, 𝒉𝒊𝒈𝒉 𝒓𝒆𝒘𝒂𝒓𝒅𝒔. ❞</br>
+    </td>
+  </tr>
+</table>
+<p align="center"><img src="watermelon.gif">꒷꒦︶꒷꒦︶ ๋ ࣭ ⭑꒷꒦꒷꒦︶꒷꒦︶ ๋ ࣭ ⭑꒷꒦꒷꒦︶꒷꒦︶ ๋ ࣭ ⭑꒷꒦<img src="redbow.gif"></p>
+<p align="center">
+ <img width="25%" src="https://github.com/user-attachments/assets/33954258-b7c6-4441-87d4-e2900c639236" />
+ <img width="25%" alt="Untitled713_202611281331012" src="https://github.com/user-attachments/assets/8a9e6c5c-b4f3-4f7c-a5cb-e3e8683e65ea" />
+ <img width="25%" alt="Untitled713_20261128133101" src="https://github.com/user-attachments/assets/38b26587-c8ff-4504-8344-670d5a7856d9" />
+</p></br>
 
-<p align="center"><img src="purple down border.png" alt="dr ratio eidolon 2, 4, and 6"width="600"></p>
-<p align="center"><img src="dr ratio 3 eidolon.png" alt="dr ratio eidolon 2, 4, and 6"></p>
-
-&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;[ata](https://giggl3zzz.atabook.org/)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<img width="45" height="18" alt="cutie" src="https://github.com/user-attachments/assets/7f4ec360-fd49-4e0a-9497-7244d6c71661" />&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;[sp](https://giggl3zzzfo.straw.page)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;<img width="76" height="18" alt="archangel" src="https://github.com/user-attachments/assets/fc6aa462-1ba3-4369-bc59-493d0b1cec13" />
-&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;[prns.cc](https://pronouns.cc/@giggl3zz)
-
-<p align="center"><img src="purple up border.png" alt="dr ratio eidolon 2, 4, and 6"width="600"></p>
-<p align="center"><img width="99" height="60" alt="blue" src="https://github.com/user-attachments/assets/e12cf673-676b-4c26-9166-2a96a8353643" /><img width="99" height="56" alt="kangel stamp 2" src="https://github.com/user-attachments/assets/238d615d-9f7f-4d1c-9135-8346f49285d9" /><img width="99" height="56" alt="kangel stamp" src="https://github.com/user-attachments/assets/a9563ed3-027f-475a-abb3-231ba3a1cb1e" /></p>
-<p align="center"><img width="180" height="240" alt="pony-town-ratio w2i c_h any plspls s-ata-kiss-lift-hoof-hearts-blush-blinking-toy55-4x" src="https://github.com/user-attachments/assets/b957be8b-228d-429b-a80d-18498639de4f" /><img width="172" height="260" alt="pony-town-waven w2i c_h any plspls s-ata-dance move 1-hearts-blush-blinking-toy58-4x" src="https://github.com/user-attachments/assets/62688ea8-d366-4571-b644-614503985d11" /><img width="148" height="208" alt="pony-town-Zacky boy oc cuds pls nv s-ata-stand-blinking-toy459-4x" src="https://github.com/user-attachments/assets/a664f821-266e-4bf6-88ac-15aa8325a5a8" /><img width="148" height="228" alt="pony-town-PT&#39;s🌺!! c_h s-ata_sp-sit-cry-blinking-toy355-4x" src="https://github.com/user-attachments/assets/964761e7-b08e-4cce-a3ad-fed87cbe57a4" /><img width="148" height="172" alt="pony-town-s-ata to get 🙏BLESSED🙏c_h-sit-blinking-4x" src="https://github.com/user-attachments/assets/e7428936-3e7d-43dd-8560-4f2e111f7c8a" /></p>
-<p align="center"> my favorite ponies of mine !! feel free to approach if u see me !</p>
+&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;[ata](https://giggl3zzz.atabook.org/)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;[sp](https://giggl3zzzfo.straw.page)&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;
+&emsp;&emsp;&emsp;[prns.cc](https://pronouns.cc/@giggl3zz)</br></br>
+<img width="736" height="82" alt="Untitled713_20261128142921" src="https://github.com/user-attachments/assets/4a1fb2ea-8015-400c-b82e-8bd4404d84b5" />
