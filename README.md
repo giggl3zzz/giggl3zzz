@@ -3,7 +3,8 @@
 
 <table>
     <tr>
-    <th align="center"> <img width="40%" height="611" alt="Untitled711_20261128165507" src="https://github.com/user-attachments/assets/c22152a1-58e1-4114-a7b2-c770236537e3" /></br>
+    <th align="center"> <img width="30%" height="478" alt="Untitled711_20261128165258" src="https://github.com/user-attachments/assets/816ddbc3-ec36-4abc-b091-492b6fba4ea5" />
+<img width="30%" height="611" alt="Untitled711_20261128165507" src="https://github.com/user-attachments/assets/c22152a1-58e1-4114-a7b2-c770236537e3" /></br>
      <img width="310" height="45" alt="Untitled712_20261128131727" src="https://github.com/user-attachments/assets/494d3da8-0601-404e-8452-c49c57c57112" /> </br>
  <p align="center"> <img src="piratebutton.gif"></br>
     ‿̩͙‿੭  <img src="whitebow.gif"> ⠀ৎ‿̩͙‿</br>
